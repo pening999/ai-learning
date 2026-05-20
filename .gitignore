@@ -1,15 +1,7 @@
-﻿# Node
-node_modules/
-npm-debug.log*
-
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-
-# OS
+# OS files
 .DS_Store
 Thumbs.db
+elevlog.txt
 
 # IDE
 .idea/
@@ -17,6 +9,16 @@ Thumbs.db
 *.swp
 *.swo
 
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*~
+*.tmp
+*.bak
+
 # Environment
 .env
 .env.local
+
